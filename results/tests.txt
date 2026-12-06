@@ -1,0 +1,15 @@
+test_bad_economy_increases_default_probability (test_credit_defaults.CreditDefaultsTests.test_bad_economy_increases_default_probability) ... ok
+test_conditional_model_moments (test_credit_defaults.CreditDefaultsTests.test_conditional_model_moments) ... ok
+test_discrete_shortfall (test_credit_defaults.CreditDefaultsTests.test_discrete_shortfall) ... ok
+test_exact_interval_edges (test_credit_defaults.CreditDefaultsTests.test_exact_interval_edges) ... ok
+test_expected_loss (test_credit_defaults.CreditDefaultsTests.test_expected_loss) ... ok
+test_independent_distribution (test_credit_defaults.CreditDefaultsTests.test_independent_distribution) ... ok
+test_independent_probability (test_credit_defaults.CreditDefaultsTests.test_independent_probability) ... ok
+test_quantile_interval (test_credit_defaults.CreditDefaultsTests.test_quantile_interval) ... ok
+test_simulation_seed_and_support (test_credit_defaults.CreditDefaultsTests.test_simulation_seed_and_support) ... ok
+test_tail_integrals (test_credit_defaults.CreditDefaultsTests.test_tail_integrals) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.569s
+
+OK

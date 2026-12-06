@@ -1,0 +1,7 @@
+rho=0%: mean=19.9965, SD=4.4223, P(D>=50)=0
+rho=5%: mean=19.9951, SD=12.2327, P(D>=50)=0.02763
+rho=10%: mean=19.9907, SD=17.4994, P(D>=50)=0.064524
+rho=20%: mean=20.0374, SD=26.8518, P(D>=50)=0.100242
+rho=30%: mean=20.0019, SD=35.8366, P(D>=50)=0.110113
+rho=50%: mean=20.0331, SD=54.9842, P(D>=50)=0.10514
+Results written to /mnt/data/correlated_credit_defaults
